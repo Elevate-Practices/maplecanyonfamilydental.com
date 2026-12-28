@@ -270,6 +270,7 @@ a.fact:hover { background: var(--tint); }
 .phead-in { display: grid; grid-template-columns: 1fr; gap: 64px; align-items: center; }
 .phead-photo .phead-in { grid-template-columns: 1.1fr .9fr; }
 .phead h1 { font-size: clamp(2.3rem, 4.6vw, 3.8rem); max-width: 18ch; }
+.form-sec { max-width: 760px; padding-bottom: 96px; text-align: center; }
 .phead-sub { font-size: 1.25rem; color: var(--muted); max-width: 46ch; }
 .ph-acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .ph-photo { margin: 0; border-radius: var(--r-lg); overflow: hidden; }
